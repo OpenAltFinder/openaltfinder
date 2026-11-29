@@ -182,7 +182,7 @@ Want to contribute? See [Contributing](#contributing).
 - [ChartDB](https://openaltfinder.com/tools/chart-db) - Database diagrams editor that allows you to visualize and design your DB with a single query. 
 - [DBeaver](https://openaltfinder.com/tools/dbeaver) - DBeaver is a free, universal database tool and SQL client for developers and analysts. Connect to MySQL, PostgreSQL, SQLite, Oracle, and dozens more with a powerful open-source IDE.
 - [NocoDB](https://openaltfinder.com/tools/nocodb) - Free, self-hostable Airtable alternative that turns any database into a smart spreadsheet with APIs, automations, and views.
-- [PocketBase](https://openaltfinder.com/tools/pocketbase) - Open source realtime backend in a single file — SQLite, auth, file storage, and admin UI in one Go binary.
+- [PocketBase](https://openaltfinder.com/tools/pocketbase) - Open source backend in a single file: realtime database, authentication, file storage and an admin dashboard in one Go executable.
 - [Portabase](https://openaltfinder.com/tools/portabase) - Open-source, self-hosted database backup and restore platform for PostgreSQL, MySQL, MongoDB, Redis, and more.
 - [Supabase](https://openaltfinder.com/tools/supabase) - The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications. 
 - [Teable](https://openaltfinder.com/tools/teable) - Teable is a no-code spreadsheet database on Postgres — a fast, open-source Airtable alternative with views, forms, automations, and developer-friendly APIs for every team.
