@@ -74,6 +74,8 @@ Want to contribute? See [Contributing](#contributing).
   - [Penetration Testing](#penetration-testing)
   - [AI Agent Security](#ai-agent-security)
   - [OSINT Tools](#osint-tools)
+- [Location & Mapping Tools](#location--mapping-tools)
+  - [Flight Tracking](#flight-tracking)
 - [Content Management System (CMS)](#content-management-system-cms)
   - [Headless CMS](#headless-cms)
   - [Page Builders](#page-builders)
@@ -159,11 +161,6 @@ Want to contribute? See [Contributing](#contributing).
 - [Podcasting](#podcasting)
   - [Podcast Apps](#podcast-apps)
   - [Podcast Hosting](#podcast-hosting)
-- [Marketing & Branding Tools](#marketing--branding-tools)
-  - [Email Marketing & Newsletters Tools](#email-marketing--newsletters-tools)
-  - [Marketing Automation](#marketing-automation)
-  - [App Store Screenshot Tools](#app-store-screenshot-tools)
-  - [App Store Optimization (ASO) Tools](#app-store-optimization-aso-tools)
 
 
 ## Software
@@ -798,6 +795,15 @@ Want to contribute? See [Contributing](#contributing).
 - [Velocity](https://openaltfinder.com/tools/velocity) - Self-hosted, keyless flight, ship and satellite tracker that keeps a replayable history you own, with source provenance on every contact.
 
 
+### Location & Mapping Tools
+
+
+#### Flight Tracking
+
+
+- [Sim Flights Tracker](https://openaltfinder.com/tools/sim-flights-tracker) - Live VATSIM and IVAO traffic on a map, with ATC alerts, flight tracks, airport METAR and events, from an open source Android app.
+
+
 ### Content Management System (CMS)
 
 
@@ -1412,47 +1418,6 @@ Want to contribute? See [Contributing](#contributing).
 
 
 - [Audicle](https://openaltfinder.com/tools/audicle) - Self-hosted service that turns saved articles and documents into a private podcast feed with cloned-voice narration.
-
-
-### Marketing & Branding Tools
-
-
-#### Email Marketing & Newsletters Tools
-
-
-- [Keila](https://openaltfinder.com/tools/keila) - Keila is the open-source newsletter and email campaign tool — a friendly Mailchimp alternative for beautiful campaigns, sign-up forms, and contact lists.
-- [Listmonk](https://openaltfinder.com/tools/listmonk) - High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single binary app. 
-- [Mautic](https://openaltfinder.com/tools/mautic) - Open-source marketing automation platform with email campaigns, lead management, and multi-channel marketing.
-- [Plunk](https://openaltfinder.com/tools/plunk) - Open-source email platform for sending transactional and marketing emails, self-hostable with a clean API.
-- [Templatical](https://openaltfinder.com/tools/templatical) - Open-source drag-and-drop email editor with JSON templates, MJML rendering, and framework-agnostic embedding.
-
-
-#### Marketing Automation
-
-
-- [Chronex](https://openaltfinder.com/tools/chronex) - Self-hostable social media scheduler for content creators and small teams with distributed job processing.
-- [CloudMeet](https://openaltfinder.com/tools/cloudmeet) - Open source Calendly alternative that runs on Cloudflare’s free tier with Google Calendar and Outlook sync.
-- [Dittofeed](https://openaltfinder.com/tools/dittofeed) -  Open-source customer engagement. Automate transactional and marketing messages across email, SMS, mobile push, WhatsApp, Slack, and more 📨 
-- [Forms.md](https://openaltfinder.com/tools/forms-md) - Developer-first open source Typeform alternative (formerly Blocks.md) with Markdown-defined forms and native Google Sheets integration.
-- [Mautic](https://openaltfinder.com/tools/mautic) - Open-source marketing automation platform with email campaigns, lead management, and multi-channel marketing.
-- [OpenPost](https://openaltfinder.com/tools/openpost) - Open-source social media manager for writing, designing, scheduling, and tracking posts — an alternative to Buffer, Canva, and CapCut.
-- [Postiz](https://openaltfinder.com/tools/postiz) - Agentic open-source social media scheduler: AI agents plan, generate, and post to 30+ networks from one calendar. Self-hostable Buffer/Hootsuite alternative.
-- [Quill Forms](https://openaltfinder.com/tools/quillforms) - Open source React-based Typeform alternative for building conversational multi-step forms, surveys, and quizzes.
-- [Someday](https://openaltfinder.com/tools/someday) - Free, self-hostable meeting scheduler built on Google Apps Script — a Cal.com and Calendly alternative for Gmail users.
-- [TellForm](https://openaltfinder.com/tools/tellform) - Open source Typeform and Google Forms alternative for building beautiful conversational forms and surveys.
-- [TryPost](https://openaltfinder.com/tools/trypost) - Open-source social media scheduler. Self-hosted Buffer alternative with AI agents, native publishing to 12 networks, and first-class MCP support.
-
-
-#### App Store Screenshot Tools
-
-
-- [App Store Screenshots Generator](https://openaltfinder.com/tools/app-store-screenshots) - An open-source AI agent skill that builds a local Next.js editor for App Store and Google Play screenshots with device frames and store-size exports.
-
-
-#### App Store Optimization (ASO) Tools
-
-
-- [AsoBeast](https://openaltfinder.com/tools/asobeast) - Self-hosted App Store Optimization tool and keyword rank tracker for the Apple App Store and Google Play, with a built-in MCP server.
 
 
 
