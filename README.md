@@ -1144,6 +1144,7 @@ Want to contribute? See [Contributing](#contributing).
 #### Team Chat & Messaging Tools
 
 
+- [Alook](https://openaltfinder.com/tools/alook) - Open-source chat workspace where your local coding agents get a handle, an inbox, and a seat in shared channels.
 - [Buzz](https://openaltfinder.com/tools/buzz) - Self-hostable workspace where humans and AI agents share channels, workflows, and git repos on one Nostr relay.
 - [Bytedesk](https://openaltfinder.com/tools/bytedesk) - Open source AI-powered omnichannel customer service platform that combines live chat, ticketing, and team collaboration as an alternative to Slack, Zendesk, Intercom, and HubSpot.
 - [Chatto](https://openaltfinder.com/tools/chatto) - A self-hosted chat application for teams and communities with video calls, voice calls, and screen sharing.
@@ -1363,6 +1364,7 @@ Want to contribute? See [Contributing](#contributing).
 - [Open Code Review](https://openaltfinder.com/tools/open-code-review) - Battle-tested AI code review agent with deterministic pipelines + LLM, fine-tuned security rules, and line-level comments.
 - [OpenCode](https://openaltfinder.com/tools/open-code) - Open-source AI coding agent with a terminal UI, desktop and web apps, bring-your-own models, agents, plugins, and MCP support.
 - [OpenComputer](https://openaltfinder.com/tools/opencomputer) - Open-source Devin alternative: a Slack-first coding agent that works on its own cloud computer and opens pull requests.
+- [OpenHands](https://openaltfinder.com/tools/openhands) - Self-hosted control center for AI coding agents, with sandboxed workspaces and scheduled automations for GitHub, Slack and other tools.
 - [Orbi](https://openaltfinder.com/tools/orbi) - Self-hosted coding factory that turns labeled GitHub Issues into independently reviewed, merged PRs and releases.
 - [Pi](https://openaltfinder.com/tools/pi-ai-agent) - Minimal, extensible open-source coding agent CLI with a multi-provider LLM API, packages, MCP support, and a TypeScript SDK.
 - [Rowboat](https://openaltfinder.com/tools/rowboat) - Open-source desktop AI coworker with a living knowledge graph, built-in email, browser, meeting notes, and code mode.
