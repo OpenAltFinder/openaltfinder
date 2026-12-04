@@ -540,6 +540,7 @@ Want to contribute? See [Contributing](#contributing).
 - [Solidtime](https://openaltfinder.com/tools/solidtime) - Modern, open source time-tracking app for freelancers and teams with project, client, task, and reporting features.
 - [Super Productivity](https://openaltfinder.com/tools/super-productivity) - Open-source to-do list and time tracker with timeboxing, a daily planner, Pomodoro focus sessions, and integrations for Jira, GitHub, and GitLab.
 - [TimeTracker](https://openaltfinder.com/tools/time-tracker) - A robust, self-hosted time tracking application designed for teams and freelancers who need reliable time management without cloud dependencies. Built with Flask and optimized for Raspberry Pi deployment, TimeTracker provides persistent timers, comprehensive reporting, and a modern web interface.
+- [Wakapi](https://openaltfinder.com/tools/wakapi) - Minimalist, self-hosted WakaTime-compatible backend that tracks coding time by project, language, editor and OS.
 
 
 #### Translation Tools
@@ -1251,6 +1252,7 @@ Want to contribute? See [Contributing](#contributing).
 #### Event Management
 
 
+- [alf.io](https://openaltfinder.com/tools/alf-io) - Open source ticket reservation system for conferences, trade shows and meetups, with payments, invoicing and check-in.
 - [Chobble Tickets](https://openaltfinder.com/tools/chobble-tickets) - Open source ticketing system with zero per-attendee fees. Self-hostable on Deno with Stripe, Square, or SumUp, and end-to-end encrypted attendee data.
 - [Event Schedule](https://openaltfinder.com/tools/event-schedule) - Open-source event calendar and ticketing platform with no platform fees on ticket sales.
 
@@ -1270,6 +1272,7 @@ Want to contribute? See [Contributing](#contributing).
 #### Ticketing
 
 
+- [alf.io](https://openaltfinder.com/tools/alf-io) - Open source ticket reservation system for conferences, trade shows and meetups, with payments, invoicing and check-in.
 - [Chobble Tickets](https://openaltfinder.com/tools/chobble-tickets) - Open source ticketing system with zero per-attendee fees. Self-hostable on Deno with Stripe, Square, or SumUp, and end-to-end encrypted attendee data.
 - [Event Schedule](https://openaltfinder.com/tools/event-schedule) - Open-source event calendar and ticketing platform with no platform fees on ticket sales.
 
