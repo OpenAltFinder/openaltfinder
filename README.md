@@ -179,6 +179,7 @@ Want to contribute? See [Contributing](#contributing).
 - [ChartDB](https://openaltfinder.com/tools/chart-db) - Database diagrams editor that allows you to visualize and design your DB with a single query. 
 - [DBeaver](https://openaltfinder.com/tools/dbeaver) - DBeaver is a free, universal database tool and SQL client for developers and analysts. Connect to MySQL, PostgreSQL, SQLite, Oracle, and dozens more with a powerful open-source IDE.
 - [NocoDB](https://openaltfinder.com/tools/nocodb) - Free, self-hostable Airtable alternative that turns any database into a smart spreadsheet with APIs, automations, and views.
+- [Peat](https://openaltfinder.com/tools/peat) - Self-hosted serverless Postgres: a maintained fork of Neon with scale to zero, instant branches and a Kubernetes operator.
 - [PocketBase](https://openaltfinder.com/tools/pocketbase) - Open source backend in a single file: realtime database, authentication, file storage and an admin dashboard in one Go executable.
 - [Portabase](https://openaltfinder.com/tools/portabase) - Open-source, self-hosted database backup and restore platform for PostgreSQL, MySQL, MongoDB, Redis, and more.
 - [Supabase](https://openaltfinder.com/tools/supabase) - The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications. 
@@ -1156,10 +1157,10 @@ Want to contribute? See [Contributing](#contributing).
 - [Fluxer](https://openaltfinder.com/tools/fluxer) - A free and open source instant messaging and VoIP chat app for friends, groups, and communities.
 - [Huly](https://openaltfinder.com/tools/huly) - All-in-one open source platform that combines project management, CRM, chat, HR, and wiki as an alternative to Linear, Jira, Slack, and Notion.
 - [Linen](https://openaltfinder.com/tools/linen) - Lightweight, Google-searchable open source Slack and Discord alternative designed for online communities.
-- [Mattermost](https://openaltfinder.com/tools/mattermost) -  Mattermost is an open source platform for secure collaboration across the entire software development lifecycle.. 
+- [Mattermost](https://openaltfinder.com/tools/mattermost) - Self-hosted team collaboration with channels, threads, Playbooks and no external dependency.
 - [Mumble](https://openaltfinder.com/tools/mumble) - Low-latency, open-source voice chat built for gaming — self-host your own server with no subscription required.
 - [Quiet](https://openaltfinder.com/tools/quiet) - Private, peer-to-peer Slack and Discord alternative built on Tor and IPFS that needs no servers and no accounts.
-- [Raven](https://openaltfinder.com/tools/raven) -  Simple, open source team messaging platform 
+- [Raven](https://openaltfinder.com/tools/raven) - Open source team chat built on Frappe, with your ERP documents inside the conversation.
 - [Rocket.Chat](https://openaltfinder.com/tools/rocket-chat) - Self-hosted team chat with channels, threads, voice and video calls, federation, plus desktop and mobile apps.
 - [Sharkord](https://openaltfinder.com/tools/sharkord) - Self-hosted chat server with voice, video, text, and screen sharing — Discord-like features on your own infrastructure.
 - [Tinode](https://openaltfinder.com/tools/tinode) - Instant messaging platform with self-hosted backend in Go and clients for iOS, Android, web, and command line.
