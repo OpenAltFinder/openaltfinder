@@ -1140,7 +1140,7 @@ Want to contribute? See [Contributing](#contributing).
 - [Onyx](https://openaltfinder.com/tools/onyx) - Onyx is an open-source AI chat and enterprise search platform with RAG that works with every LLM. Bring your own model, connect your tools, and unify all your team's knowledge.
 - [Open Notebook](https://openaltfinder.com/tools/open-notebook) - Open-source, privacy-first alternative to Google NotebookLM with multi-model AI support, podcast generation, and self-hosting.
 - [TriliumNext Notes](https://openaltfinder.com/tools/trilium-next-notes) - Hierarchical personal knowledge base with powerful note-taking, rich text editing, and scripting capabilities.
-- [Wiki.js](https://openaltfinder.com/tools/wiki-js) - Wiki.js is a modern, powerful open-source wiki app built on Node.js. Versioned, searchable, beautiful, and self-hosted — a knowledge base for any team, big or small.
+- [Wiki.js](https://openaltfinder.com/tools/wiki-js) - Node.js wiki for self-hosted documentation: Markdown pages, versioning, grouped permissions and a pluggable search backend.
 
 
 #### Team Chat & Messaging Tools
@@ -1196,7 +1196,7 @@ Want to contribute? See [Contributing](#contributing).
 - [Apache Answer](https://openaltfinder.com/tools/apache-answer) - Open-source Q&A platform for communities, help centers, and internal team knowledge bases, with voting, reputation, and a plugin system.
 - [Docmost](https://openaltfinder.com/tools/docmost) - Open-source collaborative wiki and documentation platform, an alternative to Confluence and Notion.
 - [Folio](https://openaltfinder.com/tools/folio) - Git-first team wiki with real-time editing, data tables, whiteboards, offline mode and MCP agents: a self-hosted Notion and Confluence alternative.
-- [Wiki.js](https://openaltfinder.com/tools/wiki-js) - Wiki.js is a modern, powerful open-source wiki app built on Node.js. Versioned, searchable, beautiful, and self-hosted — a knowledge base for any team, big or small.
+- [Wiki.js](https://openaltfinder.com/tools/wiki-js) - Node.js wiki for self-hosted documentation: Markdown pages, versioning, grouped permissions and a pluggable search backend.
 - [XWiki](https://openaltfinder.com/tools/xwiki) - Open-source wiki platform for teams and enterprises, offering structured content, apps, and custom page development.
 
 
@@ -1206,12 +1206,14 @@ Want to contribute? See [Contributing](#contributing).
 - [Alexandrie](https://openaltfinder.com/tools/alexandrie) - Self-hosted knowledge base with extended Markdown editor, Kanban, OIDC/SSO, PWA and offline support.
 - [BookStack](https://openaltfinder.com/tools/bookstack) - Open source wiki and documentation platform with a books/shelves/pages model — a simple, self-hostable alternative to Confluence and Notion.
 - [Docmost](https://openaltfinder.com/tools/docmost) - Open-source collaborative wiki and documentation platform, an alternative to Confluence and Notion.
+- [DokuWiki](https://openaltfinder.com/tools/dokuwiki) - Flat-file wiki with no database: every page is a plain text file you can back up by copying a folder.
 - [Folio](https://openaltfinder.com/tools/folio) - Git-first team wiki with real-time editing, data tables, whiteboards, offline mode and MCP agents: a self-hosted Notion and Confluence alternative.
 - [Golocron](https://openaltfinder.com/tools/golocron) - Golocron is a plug-and-play blogging and wiki system designed for Go backends. Markdown support, live preview, and a clean UI for quick content sites.
 - [Huly](https://openaltfinder.com/tools/huly) - All-in-one open source platform that combines project management, CRM, chat, HR, and wiki as an alternative to Linear, Jira, Slack, and Notion.
 - [kuku](https://openaltfinder.com/tools/kuku) - Open-source local-first Markdown workspace for macOS with wiki, AI editing, and encrypted sync.
+- [MediaWiki](https://openaltfinder.com/tools/mediawiki) - The wiki engine behind Wikipedia: PHP and database, built for large documentation with many editors.
 - [Outline](https://openaltfinder.com/tools/outline) - The fastest growing-team knowledge base — beautiful, realtime collaborative, feature packed, and markdown compatible Notion and Confluence alternative.
-- [Wiki.js](https://openaltfinder.com/tools/wiki-js) - Wiki.js is a modern, powerful open-source wiki app built on Node.js. Versioned, searchable, beautiful, and self-hosted — a knowledge base for any team, big or small.
+- [Wiki.js](https://openaltfinder.com/tools/wiki-js) - Node.js wiki for self-hosted documentation: Markdown pages, versioning, grouped permissions and a pluggable search backend.
 
 
 ### Bussines Software
