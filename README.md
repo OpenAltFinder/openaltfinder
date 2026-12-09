@@ -1137,6 +1137,7 @@ Want to contribute? See [Contributing](#contributing).
 - [Apache Answer](https://openaltfinder.com/tools/apache-answer) - Open-source Q&A platform for communities, help centers, and internal team knowledge bases, with voting, reputation, and a plugin system.
 - [Focalboard](https://openaltfinder.com/tools/focalboard) - Focalboard is an open-source, self-hosted project management tool — a free alternative to Trello, Notion, and Asana for boards, docs, and team planning across every workflow.
 - [Folio](https://openaltfinder.com/tools/folio) - Git-first team wiki with real-time editing, data tables, whiteboards, offline mode and MCP agents: a self-hosted Notion and Confluence alternative.
+- [Loggo](https://openaltfinder.com/tools/loggo) - Self-hosted daily note board for engineers: drop markdown logs on an infinite canvas, track tasks and tags, keep plain .md files.
 - [Onyx](https://openaltfinder.com/tools/onyx) - Onyx is an open-source AI chat and enterprise search platform with RAG that works with every LLM. Bring your own model, connect your tools, and unify all your team's knowledge.
 - [Open Notebook](https://openaltfinder.com/tools/open-notebook) - Open-source, privacy-first alternative to Google NotebookLM with multi-model AI support, podcast generation, and self-hosting.
 - [TriliumNext Notes](https://openaltfinder.com/tools/trilium-next-notes) - Hierarchical personal knowledge base with powerful note-taking, rich text editing, and scripting capabilities.
