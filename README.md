@@ -76,6 +76,7 @@ Want to contribute? See [Contributing](#contributing).
   - [OSINT Tools](#osint-tools)
 - [Location & Mapping Tools](#location--mapping-tools)
   - [Flight Tracking](#flight-tracking)
+  - [Self-Hosted Maps](#self-hosted-maps)
 - [Content Management System (CMS)](#content-management-system-cms)
   - [Headless CMS](#headless-cms)
   - [Page Builders](#page-builders)
@@ -111,6 +112,7 @@ Want to contribute? See [Contributing](#contributing).
   - [Turn-Based Strategy](#turn-based-strategy)
   - [Tycoon & Simulation Games](#tycoon--simulation-games)
   - [Text Adventure Games](#text-adventure-games)
+  - [Card & Solitaire Games](#card--solitaire-games)
 - [Outdoor & Recreation](#outdoor--recreation)
   - [Hiking & Route Planning](#hiking--route-planning)
   - [Travel Planner & Tracker](#travel-planner--tracker)
@@ -806,6 +808,15 @@ Want to contribute? See [Contributing](#contributing).
 - [Sim Flights Tracker](https://openaltfinder.com/tools/sim-flights-tracker) - Live VATSIM and IVAO traffic on a map, with ATC alerts, flight tracks, airport METAR and events, from an open source Android app.
 
 
+#### Self-Hosted Maps
+
+
+- [CoMaps](https://openaltfinder.com/tools/comaps) - A community-led fork of Organic Maps. Free offline maps for Android and iOS with no ads, no tracking, and no data collection.
+- [Dawarich Atlas](https://openaltfinder.com/tools/dawarich-atlas) - Self-hostable OpenStreetMap stack with search, routing, POIs, and transit — a privacy-first Google Maps Platform alternative that runs on your own hardware.
+- [OpenFreeMap](https://openaltfinder.com/tools/openfreemap) - Free, open-source vector map tiles from OpenStreetMap — unlimited on the public instance, or self-hosted on your own Ubuntu server.
+- [Organic Maps](https://openaltfinder.com/tools/organic-maps) - Free offline maps app for travelers, hikers, and cyclists using OpenStreetMap data. No ads, no tracking.
+
+
 ### Content Management System (CMS)
 
 
@@ -834,6 +845,7 @@ Want to contribute? See [Contributing](#contributing).
 - [Concrete CMS](https://openaltfinder.com/tools/concrete-cms) - Self-hosted PHP CMS with in-context page editing, drag-and-drop blocks, granular permissions and a marketplace of themes and add-ons. MIT licensed.
 - [EmDash](https://openaltfinder.com/tools/emdash) - A full-stack TypeScript CMS built on Astro and Cloudflare, reimagining WordPress with serverless, type-safe foundations.
 - [Golocron](https://openaltfinder.com/tools/golocron) - Golocron is a plug-and-play blogging and wiki system designed for Go backends. Markdown support, live preview, and a clean UI for quick content sites.
+- [Hatamoto](https://openaltfinder.com/tools/hatamoto) - Self-hosted CMS in one Go binary: visual page builder, blog editor, signed WebAssembly plugins, MCP for AI agents and AI-crawler analytics.
 - [WollyCMS](https://openaltfinder.com/tools/wollycms) - Self-hosted, open-source headless CMS built specifically for Astro.js with a block-based page builder.
 
 
@@ -1066,6 +1078,13 @@ Want to contribute? See [Contributing](#contributing).
 - [A Dark Room](https://openaltfinder.com/tools/a-dark-room) - Minimalist open source text adventure: light a fire, build a village, then cross a hostile world. Free in your browser, or self-host it.
 
 
+#### Card & Solitaire Games
+
+
+- [Aisleriot](https://openaltfinder.com/tools/aisleriot) - GNOME's collection of over 80 solitaire card games, playable by mouse, keyboard or trackpad and scripted in Scheme.
+- [PySolFC](https://openaltfinder.com/tools/pysolfc) - Collection of more than 1,200 solitaire and patience card games with unlimited undo, hints, statistics and plug-in support.
+
+
 ### Outdoor & Recreation
 
 
@@ -1111,6 +1130,10 @@ Want to contribute? See [Contributing](#contributing).
 #### BitTorrent Clients
 
 
+- [BiglyBT](https://openaltfinder.com/tools/biglybt) - Ad-free BitTorrent client with swarm merging, I2P/Tor support, RSS automation and remote control.
+- [Deluge](https://openaltfinder.com/tools/deluge) - Lightweight BitTorrent client built on a daemon/client model, with GTK, web and console frontends.
+- [LibreTorrent](https://openaltfinder.com/tools/libretorrent) - Free, ad-free BitTorrent client for Android with streaming, RSS auto-download, scheduling and torrent creation.
+- [qBittorrent](https://openaltfinder.com/tools/qbittorrent) - Ad-free open source BitTorrent client with a built-in search engine, RSS filters and a remote Web UI.
 - [Transmission](https://openaltfinder.com/tools/transmission) - Lightweight open source BitTorrent client with native desktop apps, a headless daemon and a built-in web UI.
 
 
