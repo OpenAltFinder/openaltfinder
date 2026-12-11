@@ -544,6 +544,7 @@ Want to contribute? See [Contributing](#contributing).
 - [Super Productivity](https://openaltfinder.com/tools/super-productivity) - Open-source to-do list and time tracker with timeboxing, a daily planner, Pomodoro focus sessions, and integrations for Jira, GitHub, and GitLab.
 - [TimeTracker](https://openaltfinder.com/tools/time-tracker) - A robust, self-hosted time tracking application designed for teams and freelancers who need reliable time management without cloud dependencies. Built with Flask and optimized for Raspberry Pi deployment, TimeTracker provides persistent timers, comprehensive reporting, and a modern web interface.
 - [Wakapi](https://openaltfinder.com/tools/wakapi) - Minimalist, self-hosted WakaTime-compatible backend that tracks coding time by project, language, editor and OS.
+- [Work Address](https://openaltfinder.com/tools/work-address) - Self-hosted time tracking with invoicing for freelancers and teams, including billable lines for AI agent runs.
 
 
 #### Translation Tools
