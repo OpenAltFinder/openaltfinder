@@ -74,6 +74,7 @@ Want to contribute? See [Contributing](#contributing).
   - [Penetration Testing](#penetration-testing)
   - [AI Agent Security](#ai-agent-security)
   - [OSINT Tools](#osint-tools)
+  - [Firewalls](#firewalls)
 - [Location & Mapping Tools](#location--mapping-tools)
   - [Flight Tracking](#flight-tracking)
   - [Self-Hosted Maps](#self-hosted-maps)
@@ -800,6 +801,12 @@ Want to contribute? See [Contributing](#contributing).
 - [Velocity](https://openaltfinder.com/tools/velocity) - Self-hosted, keyless flight, ship and satellite tracker that keeps a replayable history you own, with source provenance on every contact.
 
 
+#### Firewalls
+
+
+- [Egron](https://openaltfinder.com/tools/egron) - Open source application firewall and network monitor for macOS that shows every connection your Mac makes and lets you block the ones you do not want.
+
+
 ### Location & Mapping Tools
 
 
@@ -941,6 +948,7 @@ Want to contribute? See [Contributing](#contributing).
 #### Video Editing Tools
 
 
+- [Concat](https://openaltfinder.com/tools/concat) - Free, open-source, cross-platform video editor with auto-captions, voice isolation, text-to-speech, and AI features that run locally. No watermarks, no account, no subscription.
 - [Drift](https://openaltfinder.com/tools/drift) - Free, open-source desktop video editor for Linux, Windows, and macOS built with Qt 6 and FFmpeg.
 - [FableCut](https://openaltfinder.com/tools/fablecut) - A browser-based video editor built for humans and AI agents. Edit with a drag-and-drop UI, a JSON timeline, MCP tools, or its REST API.
 - [FilmCraft](https://openaltfinder.com/tools/filmcraft) - Open-source, clean-room reimplementation of Adobe Premiere Pro in Rust — editing, colour, captions and export.
@@ -950,7 +958,6 @@ Want to contribute? See [Contributing](#contributing).
 - [OpenCut](https://openaltfinder.com/tools/open-cut) - Open-source CapCut alternative: a privacy-first browser video editor with a timeline, effects, and local editing.
 - [OpenShot Video Editor](https://openaltfinder.com/tools/openshot) - OpenShot is a free, open-source video editor for Linux, macOS, and Windows with unlimited tracks, keyframe animation, and 3D titles.
 - [Shotcut](https://openaltfinder.com/tools/shotcut) - Cross-platform open-source video editor built on the MLT framework with a wide format support and no import required.
-- [WolfCut](https://openaltfinder.com/tools/wolfcut) - An open-source desktop video editor that mirrors the CapCut workflow without watermarks, paywalls, or account requirements.
 
 
 #### Desktop Publishing
