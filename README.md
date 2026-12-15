@@ -1179,11 +1179,12 @@ Want to contribute? See [Contributing](#contributing).
 
 
 - [Alook](https://openaltfinder.com/tools/alook) - Open-source chat workspace where your local coding agents get a handle, an inbox, and a seat in shared channels.
+- [ArcaneChat](https://openaltfinder.com/tools/arcanechat) - Private Android messenger on the chatmail network with end-to-end encryption, no phone number, and in-chat mini-apps.
 - [Buzz](https://openaltfinder.com/tools/buzz) - Self-hostable workspace where humans and AI agents share channels, workflows, and git repos on one Nostr relay.
 - [Bytedesk](https://openaltfinder.com/tools/bytedesk) - Open source AI-powered omnichannel customer service platform that combines live chat, ticketing, and team collaboration as an alternative to Slack, Zendesk, Intercom, and HubSpot.
 - [Chatto](https://openaltfinder.com/tools/chatto) - A self-hosted chat application for teams and communities with video calls, voice calls, and screen sharing.
 - [Colanode](https://openaltfinder.com/tools/colanode) - Open source, local-first Slack and Notion alternative that puts you in control of your data with offline support and end-to-end encryption.
-- [Delta Chat](https://openaltfinder.com/tools/delta-chat) - Decentralized private messenger using email infrastructure for secure, end-to-end encrypted communication.
+- [Delta Chat](https://openaltfinder.com/tools/delta-chat) - Decentralized private messenger that works over email and chatmail, with end-to-end encryption and no phone number.
 - [Discourse](https://openaltfinder.com/tools/discourse) - Open source community forum platform combining long-form discussion, real-time chat, and strong moderation. Self-host it or use managed hosting.
 - [Element](https://openaltfinder.com/tools/element) - Open-source Matrix client for secure, decentralized messaging, voice, and video — runs on your own server.
 - [Fluxer](https://openaltfinder.com/tools/fluxer) - A free and open source instant messaging and VoIP chat app for friends, groups, and communities.
