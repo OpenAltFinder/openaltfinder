@@ -462,6 +462,7 @@ Want to contribute? See [Contributing](#contributing).
 - [Securo](https://openaltfinder.com/tools/securo) - Open-source self-hosted personal finance manager with bank sync, multi-currency budgets, investments, splits, and an optional self-hosted AI assistant.
 - [Sure](https://openaltfinder.com/tools/sure) - A community-maintained open-source personal finance app for tracking accounts, investments, budgets, and net worth.
 - [Wallos](https://openaltfinder.com/tools/wallos) - Open-source, self-hosted subscription tracker for visualizing recurring expenses, managing budgets, and saving money.
+- [Yuvomi](https://openaltfinder.com/tools/yuvomi) - Self-hosted family planner combining tasks, calendar, meals, recipes, shopping, budget, documents and health in one privacy-first PWA.
 
 
 #### Ebook & Comic Readers
@@ -532,6 +533,7 @@ Want to contribute? See [Contributing](#contributing).
 - [tududi](https://openaltfinder.com/tools/tududi) - Self-hosted task management that combines personal todo lists with powerful project organization. Built for individuals and teams who value privacy and control.
 - [WeKan](https://openaltfinder.com/tools/wekan) - WeKan is an open-source kanban board built with Meteor — a free, self-hosted Trello alternative for tracking tasks, lists, cards, and shared team workflows with full control.
 - [Worklog](https://openaltfinder.com/tools/worklog) - Local-first desktop project manager for small dev teams with Kanban workflow and zero cloud dependency.
+- [Yuvomi](https://openaltfinder.com/tools/yuvomi) - Self-hosted family planner combining tasks, calendar, meals, recipes, shopping, budget, documents and health in one privacy-first PWA.
 
 
 #### Time Tracking Tools
@@ -635,6 +637,7 @@ Want to contribute? See [Contributing](#contributing).
 - [Bigcapital](https://openaltfinder.com/tools/bigcapital) - Open-source double-entry accounting and inventory platform for small businesses, with invoicing, bank feeds, and reports.
 - [InvenTree](https://openaltfinder.com/tools/inventree) - Open-source inventory management for parts, stock, BOMs, and builds, aimed at electronics makers, SMEs, and hobbyists.
 - [OpenInvento](https://openaltfinder.com/tools/openinvento) - Self-hosted inventory manager for households, homelabs, and small businesses. Free for non-commercial use.
+- [Yuvomi](https://openaltfinder.com/tools/yuvomi) - Self-hosted family planner combining tasks, calendar, meals, recipes, shopping, budget, documents and health in one privacy-first PWA.
 
 
 #### Research & Archival Tools
@@ -669,6 +672,7 @@ Want to contribute? See [Contributing](#contributing).
 
 
 - [Grocy](https://openaltfinder.com/tools/grocy) - Self-hosted household ERP for groceries, stock, meal planning, recipes, shopping lists, chores, and battery tracking.
+- [Yuvomi](https://openaltfinder.com/tools/yuvomi) - Self-hosted family planner combining tasks, calendar, meals, recipes, shopping, budget, documents and health in one privacy-first PWA.
 
 
 #### Recipe Management
@@ -678,6 +682,7 @@ Want to contribute? See [Contributing](#contributing).
 - [Mealie](https://openaltfinder.com/tools/mealie) - Self-hosted recipe manager and meal planner that imports recipes from any URL and generates shopping lists.
 - [Norish](https://openaltfinder.com/tools/norish) - Realtime, self-hosted recipe app for households: import recipes from anywhere, plan meals, share groceries and cook together.
 - [Tandoor Recipes](https://openaltfinder.com/tools/tandoor-recipes) - Open-source, self-hosted recipe manager — import from any website, plan meals, build shopping lists and cook with family. Free alternative to Paprika.
+- [Yuvomi](https://openaltfinder.com/tools/yuvomi) - Self-hosted family planner combining tasks, calendar, meals, recipes, shopping, budget, documents and health in one privacy-first PWA.
 
 
 ### AI & Machine Learning
