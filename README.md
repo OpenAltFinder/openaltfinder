@@ -65,6 +65,7 @@ Want to contribute? See [Contributing](#contributing).
   - [AI Summarization](#ai-summarization)
   - [AI Gateways & Model Routing](#ai-gateways--model-routing)
   - [Voice AI & Speech Tools](#voice-ai--speech-tools)
+  - [Desktop AI Agents](#desktop-ai-agents)
 - [Security & Privacy Tools](#security--privacy-tools)
   - [Secure Tunnels](#secure-tunnels)
   - [2FA Authentication](#2fa-authentication)
@@ -737,6 +738,12 @@ Want to contribute? See [Contributing](#contributing).
 
 - [Audicle](https://openaltfinder.com/tools/audicle) - Self-hosted service that turns saved articles and documents into a private podcast feed with cloned-voice narration.
 - [VoiceStudio](https://openaltfinder.com/tools/voicestudio) - Fully local voice cloning, dubbing, dictation, and transcription in one desktop app - an open-source ElevenLabs replacement.
+
+
+#### Desktop AI Agents
+
+
+- [Opensky](https://openaltfinder.com/tools/opensky) - Free open-source AI desktop agent for macOS, Windows and Linux that controls apps by voice or text, with ChatGPT, Gemini or offline Ollama models.
 
 
 ### Security & Privacy Tools
