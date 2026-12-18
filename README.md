@@ -55,6 +55,7 @@ Want to contribute? See [Contributing](#contributing).
   - [Photo Management](#photo-management)
   - [Window Management](#window-management)
   - [Calendar & Contacts Servers](#calendar--contacts-servers)
+  - [Mouse Gestures & Input Tools](#mouse-gestures--input-tools)
 - [Food & Cooking](#food--cooking)
   - [Pantry & Household Management](#pantry--household-management)
   - [Recipe Management](#recipe-management)
@@ -666,6 +667,12 @@ Want to contribute? See [Contributing](#contributing).
 - [Baikal](https://openaltfinder.com/tools/baikal) - Self-hosted CalDAV and CardDAV server that syncs calendars and contacts to Apple, Android, Thunderbird, and other standard clients.
 
 
+#### Mouse Gestures & Input Tools
+
+
+- [Mousetroke](https://openaltfinder.com/tools/mousetroke) - Free, open-source mouse gestures and hot corners for Windows and macOS: draw a stroke to run shortcuts, window actions or scripts.
+
+
 ### Food & Cooking
 
 
@@ -728,6 +735,7 @@ Want to contribute? See [Contributing](#contributing).
 #### AI Gateways & Model Routing
 
 
+- [AI Panel](https://openaltfinder.com/tools/ai-panel) - Self-hosted AI API gateway for reselling LLM access: bring upstream keys, set markups, sell top-up packs, and meter customer usage.
 - [Experiential](https://openaltfinder.com/tools/experiential) - Open source AI gateway and router that exposes hosted, BYOK, local, and custom models through one OpenAI-compatible API.
 - [OmniRoute](https://openaltfinder.com/tools/omniroute) - Self-hosted AI gateway that sends Claude Code, Cursor and other coding tools through hundreds of providers with free-tier fallback and token compression.
 - [UnoRouter](https://openaltfinder.com/tools/unorouter) - Self-hostable frontend for an AI model gateway: model catalog, API keys, usage and a local-first chat client.
@@ -743,6 +751,7 @@ Want to contribute? See [Contributing](#contributing).
 #### Desktop AI Agents
 
 
+- [Dive Makeup](https://openaltfinder.com/tools/dive-makeup) - Open-source real-time visual desktop tutor and computer-use agent for macOS, Windows and Linux, with BYOK models and read-only defaults.
 - [Opensky](https://openaltfinder.com/tools/opensky) - Free open-source AI desktop agent for macOS, Windows and Linux that controls apps by voice or text, with ChatGPT, Gemini or offline Ollama models.
 
 
