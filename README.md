@@ -67,6 +67,7 @@ Want to contribute? See [Contributing](#contributing).
   - [AI Gateways & Model Routing](#ai-gateways--model-routing)
   - [Voice AI & Speech Tools](#voice-ai--speech-tools)
   - [Desktop AI Agents](#desktop-ai-agents)
+  - [Personal AI Agents](#personal-ai-agents)
 - [Security & Privacy Tools](#security--privacy-tools)
   - [Secure Tunnels](#secure-tunnels)
   - [2FA Authentication](#2fa-authentication)
@@ -753,6 +754,12 @@ Want to contribute? See [Contributing](#contributing).
 
 - [Dive Makeup](https://openaltfinder.com/tools/dive-makeup) - Open-source real-time visual desktop tutor and computer-use agent for macOS, Windows and Linux, with BYOK models and read-only defaults.
 - [Opensky](https://openaltfinder.com/tools/opensky) - Free open-source AI desktop agent for macOS, Windows and Linux that controls apps by voice or text, with ChatGPT, Gemini or offline Ollama models.
+
+
+#### Personal AI Agents
+
+
+- [Rakazo](https://openaltfinder.com/tools/rakazo) - Open-source, self-hosted Grok Bot alternative with AI teammates that each get memory, routines, apps, and their own computer.
 
 
 ### Security & Privacy Tools
