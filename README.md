@@ -56,6 +56,8 @@ Want to contribute? See [Contributing](#contributing).
   - [Window Management](#window-management)
   - [Calendar & Contacts Servers](#calendar--contacts-servers)
   - [Mouse Gestures & Input Tools](#mouse-gestures--input-tools)
+- [CAD Software](#cad-software)
+  - [Floor Plan & Architectural CAD](#floor-plan--architectural-cad)
 - [Food & Cooking](#food--cooking)
   - [Pantry & Household Management](#pantry--household-management)
   - [Recipe Management](#recipe-management)
@@ -164,9 +166,6 @@ Want to contribute? See [Contributing](#contributing).
   - [Localization & Translation Management](#localization--translation-management)
   - [Feature Flag & Experimentation Tools](#feature-flag--experimentation-tools)
   - [Code Snippet Managers](#code-snippet-managers)
-- [Podcasting](#podcasting)
-  - [Podcast Apps](#podcast-apps)
-  - [Podcast Hosting](#podcast-hosting)
 
 
 ## Software
@@ -182,6 +181,7 @@ Want to contribute? See [Contributing](#contributing).
 - [Baserow](https://openaltfinder.com/tools/baserow) - Baserow is an open source no-code database and Airtable alternative. Create your own database without technical experience. Our user friendly no-code tool gives you the powers of a developer without leaving your browser.
 
 - [Beekeeper Studio](https://openaltfinder.com/tools/beekeeper-studio) - Modern and easy to use SQL client for MySQL, Postgres, SQLite, SQL Server, and more. Linux, MacOS, and Windows. 
+- [BosBase](https://openaltfinder.com/tools/bosbase) - Self-hosted Go backend on PostgreSQL with REST and GraphQL APIs, auth, built-in S3 and mail servers, and an MCP server for AI agents.
 - [ChartDB](https://openaltfinder.com/tools/chart-db) - Database diagrams editor that allows you to visualize and design your DB with a single query. 
 - [DBeaver](https://openaltfinder.com/tools/dbeaver) - DBeaver is a free, universal database tool and SQL client for developers and analysts. Connect to MySQL, PostgreSQL, SQLite, Oracle, and dozens more with a powerful open-source IDE.
 - [NocoDB](https://openaltfinder.com/tools/nocodb) - Free, self-hostable Airtable alternative that turns any database into a smart spreadsheet with APIs, automations, and views.
@@ -672,6 +672,15 @@ Want to contribute? See [Contributing](#contributing).
 
 
 - [Mousetroke](https://openaltfinder.com/tools/mousetroke) - Free, open-source mouse gestures and hot corners for Windows and macOS: draw a stroke to run shortcuts, window actions or scripts.
+
+
+### CAD Software
+
+
+#### Floor Plan & Architectural CAD
+
+
+- [TrueDraft CAD](https://openaltfinder.com/tools/truedraft-cad) - Open-source browser 2D/3D floor plan CAD with DXF import/export, scaled blueprint PDFs, and 3D-print STL.
 
 
 ### Food & Cooking
@@ -1470,23 +1479,6 @@ Want to contribute? See [Contributing](#contributing).
 
 
 - [ByteStash](https://openaltfinder.com/tools/bytestash) - Self-hosted code snippet manager with language filters, API keys, and an MCP endpoint for AI assistants.
-
-
-### Podcasting
-
-
-#### Podcast Apps
-
-
-- [MinusPod](https://openaltfinder.com/tools/minuspod) - Self-hosted podcast server that uses AI to automatically remove ads from episodes before you hit play.
-- [Open Notebook](https://openaltfinder.com/tools/open-notebook) - Open-source, privacy-first alternative to Google NotebookLM with multi-model AI support, podcast generation, and self-hosting.
-- [podgrab](https://openaltfinder.com/tools/podgrab) - A self-hosted podcast manager/downloader/archiver tool to download podcast episodes as soon as they become live with an integrated player.
-
-
-#### Podcast Hosting
-
-
-- [Audicle](https://openaltfinder.com/tools/audicle) - Self-hosted service that turns saved articles and documents into a private podcast feed with cloned-voice narration.
 
 
 
