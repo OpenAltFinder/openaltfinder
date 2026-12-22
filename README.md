@@ -365,6 +365,7 @@ Want to contribute? See [Contributing](#contributing).
 - [Maxun](https://openaltfinder.com/tools/maxun) - Open-source no-code platform for web scraping, crawling, monitoring and AI data extraction.
 - [n8n](https://openaltfinder.com/tools/n8n) - Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. 
 - [Rowboat](https://openaltfinder.com/tools/rowboat) - Open-source desktop AI coworker with a living knowledge graph, built-in email, browser, meeting notes, and code mode.
+- [Skyvern](https://openaltfinder.com/tools/skyvern) - Open-source AI browser automation platform that uses LLMs and computer vision to run web workflows.
 - [Stream32](https://openaltfinder.com/tools/stream32) - Open-source ESP32-powered stream deck with a cross-platform Electron companion app for launching apps, hotkeys, and multi-step actions.
 - [Trigger.dev](https://openaltfinder.com/tools/trigger-dev) - Open-source platform for building and deploying reliable background jobs, scheduled tasks, and AI workflows in TypeScript.
 
@@ -577,6 +578,7 @@ Want to contribute? See [Contributing](#contributing).
 
 
 - [calrs](https://openaltfinder.com/tools/calrs) - A fast, self-hostable scheduling platform written in Rust, like Cal.com but without Node.js or a database server.
+- [OpenReception](https://openaltfinder.com/tools/openreception) - Self-hostable, end-to-end encrypted appointment booking platform designed for medical practices and organizations.
 
 
 #### RSS Readers
@@ -727,6 +729,7 @@ Want to contribute? See [Contributing](#contributing).
 - [Omnara](https://openaltfinder.com/tools/omnara) - Open-source managed agent platform for running AI agents on any model and any machine, self-hostable via Docker.
 - [OpenComputer](https://openaltfinder.com/tools/opencomputer) - Open-source Devin alternative: a Slack-first coding agent that works on its own cloud computer and opens pull requests.
 - [Sim](https://openaltfinder.com/tools/sim) - Sim is an open-source workspace to build, deploy, and orchestrate AI agents and agentic workflows. Visually connect LLMs, tools, and data sources without giving up control.
+- [Skyvern](https://openaltfinder.com/tools/skyvern) - Open-source AI browser automation platform that uses LLMs and computer vision to run web workflows.
 - [Tale](https://openaltfinder.com/tools/tale) - Open-source workspace where teams and AI agents plan tasks, run them in sandboxes, and review results together.
 
 
