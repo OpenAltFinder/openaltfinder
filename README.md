@@ -56,6 +56,7 @@ Want to contribute? See [Contributing](#contributing).
   - [Window Management](#window-management)
   - [Calendar & Contacts Servers](#calendar--contacts-servers)
   - [Mouse Gestures & Input Tools](#mouse-gestures--input-tools)
+  - [Whiteboard & Diagramming](#whiteboard--diagramming)
 - [CAD Software](#cad-software)
   - [Floor Plan & Architectural CAD](#floor-plan--architectural-cad)
 - [Food & Cooking](#food--cooking)
@@ -274,6 +275,7 @@ Want to contribute? See [Contributing](#contributing).
 - [OpenCloud](https://openaltfinder.com/tools/opencloud) - OpenCloud is an open-source platform for file management, sharing, and team collaboration. It's easy to deploy, fully self-hostable, and built for modern, privacy-first workflows.
 - [Runtipi](https://openaltfinder.com/tools/runtipi) - Open-source homeserver orchestrator that turns any Linux server or Raspberry Pi into a personal cloud with one-click installs for 270+ self-hosted apps.
 - [SelfPrivacy](https://openaltfinder.com/tools/selfprivacy) - Free app that turns a Hetzner or DigitalOcean VPS into your own private cloud, deploying email, Nextcloud, VPN, and more from Android or desktop.
+- [TableOS](https://openaltfinder.com/tools/tableos) - Debian-based operating system that turns an ordinary computer into a private self-hosting server in about 15 minutes.
 
 
 #### Search Tools
@@ -412,6 +414,7 @@ Want to contribute? See [Contributing](#contributing).
 - [memos](https://openaltfinder.com/tools/memos) - Privacy-first, self-hosted note-taking platform with markdown support, tagging, and built-in AI — a lightweight alternative to Notion and Obsidian.
 - [Mnemo](https://openaltfinder.com/tools/mnemo) - Mnemo is a free, open-source desktop study app combining block-based notes, FSRS flashcards, and mind maps with no accounts or tracking.
 - [NoteDiscovery](https://openaltfinder.com/tools/notediscovery) - A self-hosted knowledge base for note-taking with markdown support, Zettelkasten methodology, and Docker deployment.
+- [Odysseus](https://openaltfinder.com/tools/odysseus) - Self-hosted AI workspace with chat, agents, deep research, documents, notes, email, and calendar — an open alternative to ChatGPT, Claude, and Perplexity.
 - [Open Notebook](https://openaltfinder.com/tools/open-notebook) - Open-source, privacy-first alternative to Google NotebookLM with multi-model AI support, podcast generation, and self-hosting.
 - [OpenHabitTracker](https://openaltfinder.com/tools/openhabittracker) - Offline-first notes, tasks, and habit tracker for web, desktop, and mobile, with optional self-hosted sync.
 - [OpenKnowledge](https://openaltfinder.com/tools/openknowledge) - AI-native, local-first markdown editor and LLM wiki with built-in integrations for Claude, Codex, and other agents.
@@ -676,6 +679,12 @@ Want to contribute? See [Contributing](#contributing).
 - [Mousetroke](https://openaltfinder.com/tools/mousetroke) - Free, open-source mouse gestures and hot corners for Windows and macOS: draw a stroke to run shortcuts, window actions or scripts.
 
 
+#### Whiteboard & Diagramming
+
+
+- [Notorious](https://openaltfinder.com/tools/notorious) - Local-first infinite whiteboard for Windows, macOS and Linux with AI agent chat and MCP, replacing Miro, Mural and FigJam.
+
+
 ### CAD Software
 
 
@@ -713,6 +722,7 @@ Want to contribute? See [Contributing](#contributing).
 
 - [Hob](https://openaltfinder.com/tools/hob) - Free, MIT-licensed desktop AI assistant that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows, and Linux.
 - [Lobe Chat](https://openaltfinder.com/tools/lobe-chat) - Open-source AI chat and agent platform with multi-provider support, RAG, plugins, and an agent marketplace — self-hostable ChatGPT alternative.
+- [Odysseus](https://openaltfinder.com/tools/odysseus) - Self-hosted AI workspace with chat, agents, deep research, documents, notes, email, and calendar — an open alternative to ChatGPT, Claude, and Perplexity.
 - [Ollama](https://openaltfinder.com/tools/ollama) - Get up and running with Llama 3.3, DeepSeek-R1, Phi-4, Gemma 3, Mistral Small 3.1 and other large language models. 
 - [Onyx](https://openaltfinder.com/tools/onyx) - Onyx is an open-source AI chat and enterprise search platform with RAG that works with every LLM. Bring your own model, connect your tools, and unify all your team's knowledge.
 - [Open Notebook](https://openaltfinder.com/tools/open-notebook) - Open-source, privacy-first alternative to Google NotebookLM with multi-model AI support, podcast generation, and self-hosting.
@@ -758,7 +768,7 @@ Want to contribute? See [Contributing](#contributing).
 
 
 - [Audicle](https://openaltfinder.com/tools/audicle) - Self-hosted service that turns saved articles and documents into a private podcast feed with cloned-voice narration.
-- [VoiceStudio](https://openaltfinder.com/tools/voicestudio) - Fully local voice cloning, dubbing, dictation, and transcription in one desktop app - an open-source ElevenLabs replacement.
+- [VoiceStudio](https://openaltfinder.com/tools/voicestudio) - Fully local voice cloning, voice design, dubbing, dictation, and transcription app - an open-source ElevenLabs replacement.
 
 
 #### Desktop AI Agents
@@ -771,6 +781,7 @@ Want to contribute? See [Contributing](#contributing).
 #### Personal AI Agents
 
 
+- [Odysseus](https://openaltfinder.com/tools/odysseus) - Self-hosted AI workspace with chat, agents, deep research, documents, notes, email, and calendar — an open alternative to ChatGPT, Claude, and Perplexity.
 - [Rakazo](https://openaltfinder.com/tools/rakazo) - Open-source, self-hosted Grok Bot alternative with AI teammates that each get memory, routines, apps, and their own computer.
 
 
@@ -1209,6 +1220,7 @@ Want to contribute? See [Contributing](#contributing).
 - [Focalboard](https://openaltfinder.com/tools/focalboard) - Focalboard is an open-source, self-hosted project management tool — a free alternative to Trello, Notion, and Asana for boards, docs, and team planning across every workflow.
 - [Folio](https://openaltfinder.com/tools/folio) - Git-first team wiki with real-time editing, data tables, whiteboards, offline mode and MCP agents: a self-hosted Notion and Confluence alternative.
 - [Loggo](https://openaltfinder.com/tools/loggo) - Self-hosted daily note board for engineers: drop markdown logs on an infinite canvas, track tasks and tags, keep plain .md files.
+- [Odysseus](https://openaltfinder.com/tools/odysseus) - Self-hosted AI workspace with chat, agents, deep research, documents, notes, email, and calendar — an open alternative to ChatGPT, Claude, and Perplexity.
 - [Onyx](https://openaltfinder.com/tools/onyx) - Onyx is an open-source AI chat and enterprise search platform with RAG that works with every LLM. Bring your own model, connect your tools, and unify all your team's knowledge.
 - [Open Notebook](https://openaltfinder.com/tools/open-notebook) - Open-source, privacy-first alternative to Google NotebookLM with multi-model AI support, podcast generation, and self-hosting.
 - [TriliumNext Notes](https://openaltfinder.com/tools/trilium-next-notes) - Hierarchical personal knowledge base with powerful note-taking, rich text editing, and scripting capabilities.
