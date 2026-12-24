@@ -275,7 +275,7 @@ Want to contribute? See [Contributing](#contributing).
 - [OpenCloud](https://openaltfinder.com/tools/opencloud) - OpenCloud is an open-source platform for file management, sharing, and team collaboration. It's easy to deploy, fully self-hostable, and built for modern, privacy-first workflows.
 - [Runtipi](https://openaltfinder.com/tools/runtipi) - Open-source homeserver orchestrator that turns any Linux server or Raspberry Pi into a personal cloud with one-click installs for 270+ self-hosted apps.
 - [SelfPrivacy](https://openaltfinder.com/tools/selfprivacy) - Free app that turns a Hetzner or DigitalOcean VPS into your own private cloud, deploying email, Nextcloud, VPN, and more from Android or desktop.
-- [TableOS](https://openaltfinder.com/tools/tableos) - Debian-based operating system that turns an ordinary computer into a private self-hosting server in about 15 minutes.
+- [TableOS](https://openaltfinder.com/tools/tableos) - Debian-based operating system, currently in beta, that turns an ordinary computer into a private self-hosting server in about 15 minutes.
 
 
 #### Search Tools
@@ -561,6 +561,7 @@ Want to contribute? See [Contributing](#contributing).
 
 
 - [Linguist](https://openaltfinder.com/tools/linguist) - Translate web pages, highlighted text, Netflix subtitles, private messages, speak the translated text, and save important translations to your personal dictionary to learn words even offline 
+- [Nola Translator](https://openaltfinder.com/tools/nola-translator) - Open-source desktop app and browser extension for AI-powered live captions, speech, screen, document, video and game translation.
 
 
 #### Travel Planning
@@ -774,6 +775,7 @@ Want to contribute? See [Contributing](#contributing).
 #### Desktop AI Agents
 
 
+- [Dardo](https://openaltfinder.com/tools/dardo) - Open-source voice and screen agent for the Mac that looks at your screen, clicks and types with Claude, ChatGPT or your own model.
 - [Dive Makeup](https://openaltfinder.com/tools/dive-makeup) - Open-source real-time visual desktop tutor and computer-use agent for macOS, Windows and Linux, with BYOK models and read-only defaults.
 - [Opensky](https://openaltfinder.com/tools/opensky) - Free open-source AI desktop agent for macOS, Windows and Linux that controls apps by voice or text, with ChatGPT, Gemini or offline Ollama models.
 
@@ -781,6 +783,7 @@ Want to contribute? See [Contributing](#contributing).
 #### Personal AI Agents
 
 
+- [kwant](https://openaltfinder.com/tools/kwant) - Self-hosted team of AI bots with shared spaces, handoffs, approvals and routines, replacing Grok Bot, Claude Duet and OpenAI Dots.
 - [Odysseus](https://openaltfinder.com/tools/odysseus) - Self-hosted AI workspace with chat, agents, deep research, documents, notes, email, and calendar — an open alternative to ChatGPT, Claude, and Perplexity.
 - [Rakazo](https://openaltfinder.com/tools/rakazo) - Open-source, self-hosted Grok Bot alternative with AI teammates that each get memory, routines, apps, and their own computer.
 
