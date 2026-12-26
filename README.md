@@ -59,6 +59,7 @@ Want to contribute? See [Contributing](#contributing).
   - [Whiteboard & Diagramming](#whiteboard--diagramming)
 - [CAD Software](#cad-software)
   - [Floor Plan & Architectural CAD](#floor-plan--architectural-cad)
+  - [3D Modeling Software](#3d-modeling-software)
 - [Food & Cooking](#food--cooking)
   - [Pantry & Household Management](#pantry--household-management)
   - [Recipe Management](#recipe-management)
@@ -576,6 +577,7 @@ Want to contribute? See [Contributing](#contributing).
 
 
 - [Ladybird](https://openaltfinder.com/tools/ladybird) - A truly independent web browser built from scratch, with no Chromium, WebKit, or Gecko code.
+- [Ombrine](https://openaltfinder.com/tools/ombrine) - A privacy-focused desktop web browser written from scratch in Go, with its own rendering and JavaScript engines.
 
 
 #### Appointment Scheduling
@@ -693,6 +695,12 @@ Want to contribute? See [Contributing](#contributing).
 
 
 - [TrueDraft CAD](https://openaltfinder.com/tools/truedraft-cad) - Open-source browser 2D/3D floor plan CAD with DXF import/export, scaled blueprint PDFs, and 3D-print STL.
+
+
+#### 3D Modeling Software
+
+
+- [BenchUp](https://openaltfinder.com/tools/benchup) - Free, open-source 3D woodworking design app with joinery, cut lists, and cost estimates for desktop and web.
 
 
 ### Food & Cooking
