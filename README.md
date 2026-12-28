@@ -236,6 +236,7 @@ Want to contribute? See [Contributing](#contributing).
 - [Rootprint](https://openaltfinder.com/tools/rootprint) - Open-source, self-hosted log management with full-text search on object storage, OpenTelemetry ingestion, and team access control.
 - [Sentry](https://openaltfinder.com/tools/sentry) - Self-hosted error tracking and performance monitoring: issues, traces, replays, logs, and cron monitors on your own infrastructure.
 - [SigNoz](https://openaltfinder.com/tools/signoz) - OpenTelemetry-native observability platform for logs, metrics, traces, alerts, and exceptions — a self-hostable Datadog and New Relic alternative.
+- [SolidPing](https://openaltfinder.com/tools/solidping) - Self-hosted uptime monitoring in a single Go binary with 51 check types, multi-region workers, incidents, on-call, and status pages.
 - [Uptime Kuma](https://openaltfinder.com/tools/uptime-kuma) - Self-hosted uptime monitoring tool with a polished UI, 90+ notification integrations, and built-in public status pages.
 - [UptimeKit](https://openaltfinder.com/tools/uptimekit) - UptimeKit is a distributed monitoring and status page platform with fault-tolerant architecture. Watch services worldwide and keep users informed at a glance with clean public pages.
 
@@ -399,6 +400,7 @@ Want to contribute? See [Contributing](#contributing).
 
 
 - [AFFiNE](https://openaltfinder.com/tools/affine) - Open-source knowledge base combining note-taking, whiteboard, and project planning in one workspace.
+- [anarlog](https://openaltfinder.com/tools/anarlog) - Open-source, local-first AI notepad for meetings with on-device transcription, local SQLite storage, and bring-your-own AI models.
 - [Anchor](https://openaltfinder.com/tools/anchor) - Offline-first, self-hostable note-taking app with rich text, tags, attachments, and cross-device sync via Docker.
 - [Atomic](https://openaltfinder.com/tools/atomic) - A self-hosted personal knowledge base that turns markdown notes into an AI-augmented knowledge graph with semantic search and wiki synthesis.
 - [Files.md](https://openaltfinder.com/tools/files-md) - A simple local-first note-taking app for your plain .md files with Telegram bot access.
@@ -761,6 +763,7 @@ Want to contribute? See [Contributing](#contributing).
 #### AI Summarization
 
 
+- [anarlog](https://openaltfinder.com/tools/anarlog) - Open-source, local-first AI notepad for meetings with on-device transcription, local SQLite storage, and bring-your-own AI models.
 - [Apogee](https://openaltfinder.com/tools/apogee) - Private, in-browser AI summarizer for articles, videos, and PDFs that runs entirely on-device via WebGPU, WebAssembly, or a local Ollama instance.
 
 
@@ -776,6 +779,7 @@ Want to contribute? See [Contributing](#contributing).
 #### Voice AI & Speech Tools
 
 
+- [anarlog](https://openaltfinder.com/tools/anarlog) - Open-source, local-first AI notepad for meetings with on-device transcription, local SQLite storage, and bring-your-own AI models.
 - [Audicle](https://openaltfinder.com/tools/audicle) - Self-hosted service that turns saved articles and documents into a private podcast feed with cloned-voice narration.
 - [VoiceStudio](https://openaltfinder.com/tools/voicestudio) - Fully local voice cloning, voice design, dubbing, dictation, and transcription app - an open-source ElevenLabs replacement.
 
