@@ -795,6 +795,7 @@ Want to contribute? See [Contributing](#contributing).
 #### Personal AI Agents
 
 
+- [dusk bot](https://openaltfinder.com/tools/dusk-bot) - Source-available Grok Bot alternative that runs a team of AI bots, each with its own memory, routines, and computer, on your own machine or server.
 - [kwant](https://openaltfinder.com/tools/kwant) - Self-hosted team of AI bots with shared spaces, handoffs, approvals and routines, replacing Grok Bot, Claude Duet and OpenAI Dots.
 - [Odysseus](https://openaltfinder.com/tools/odysseus) - Self-hosted AI workspace with chat, agents, deep research, documents, notes, email, and calendar — an open alternative to ChatGPT, Claude, and Perplexity.
 - [Rakazo](https://openaltfinder.com/tools/rakazo) - Open-source, self-hosted Grok Bot alternative with AI teammates that each get memory, routines, apps, and their own computer.
