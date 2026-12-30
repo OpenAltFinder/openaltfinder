@@ -495,6 +495,7 @@ Want to contribute? See [Contributing](#contributing).
 
 - [Floppy](https://openaltfinder.com/tools/floppy) - Self-hosted all-in-one media tracker and Trakt alternative for movies, TV, anime, books, games, music, and podcasts.
 - [MovieLab](https://openaltfinder.com/tools/movielab) - An open source movie and TV show tracker app for Android with IMDb integration.
+- [OpenTV](https://openaltfinder.com/tools/opentv) - Open-source TV Time alternative for iPhone and Android that imports your full TV Time export and keeps your library on your phone.
 - [Ryot](https://openaltfinder.com/tools/ryot) - Self-hosted tracker for media consumption and fitness, with imports from Trakt, Goodreads, MyAnimeList, Plex, Jellyfin and more.
 - [Scrob](https://openaltfinder.com/tools/scrob) - Self-hosted media tracker that syncs your Jellyfin, Plex, or Emby libraries, tracks watch history, ratings, and lists — your own private Letterboxd + Trakt.
 - [Watcharr](https://openaltfinder.com/tools/watcharr) - Self-hostable watchlist tracker for movies, TV shows, anime, and video games with a clean modern UI.
@@ -1010,6 +1011,7 @@ Want to contribute? See [Contributing](#contributing).
 - [HyCanvas](https://openaltfinder.com/tools/hycanvas) - Open-source AI-native design platform for social graphics, presentations, video, and whiteboards. Self-hosted, with no paywalls or watermarks.
 - [OpenCut](https://openaltfinder.com/tools/open-cut) - Open-source CapCut alternative: a privacy-first browser video editor with a timeline, effects, and local editing.
 - [OpenPost](https://openaltfinder.com/tools/openpost) - Open-source social media manager for writing, designing, scheduling, and tracking posts — an alternative to Buffer, Canva, and CapCut.
+- [OpenTempl](https://openaltfinder.com/tools/opentempl) - Free, open source Canva alternative for posters, social posts, menus and slides, with 337 templates and offline editing.
 
 
 #### Video Editing Tools
@@ -1032,6 +1034,7 @@ Want to contribute? See [Contributing](#contributing).
 
 - [DesignCraft](https://openaltfinder.com/tools/designcraft) - Open-source, clean-room reimplementation of Adobe InDesign in Rust — page layout and publishing.
 - [Doory](https://openaltfinder.com/tools/doory) - Open-source browser design editor for posters, social posts and slides, with templates, real-time co-editing and PNG, SVG, PDF and video exports.
+- [OpenTempl](https://openaltfinder.com/tools/opentempl) - Free, open source Canva alternative for posters, social posts, menus and slides, with 337 templates and offline editing.
 
 
 #### UI & UX Design Tools
