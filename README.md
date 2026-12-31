@@ -495,7 +495,7 @@ Want to contribute? See [Contributing](#contributing).
 
 - [Floppy](https://openaltfinder.com/tools/floppy) - Self-hosted all-in-one media tracker and Trakt alternative for movies, TV, anime, books, games, music, and podcasts.
 - [MovieLab](https://openaltfinder.com/tools/movielab) - An open source movie and TV show tracker app for Android with IMDb integration.
-- [OpenTV](https://openaltfinder.com/tools/opentv) - Open-source TV Time alternative for iPhone and Android that imports your full TV Time export and keeps your library on your phone.
+- [OpenTV](https://openaltfinder.com/tools/opentv) - Open-source TV Time alternative for iPhone and Android that imports your full TV Time or Trakt export and keeps your library on your phone.
 - [Ryot](https://openaltfinder.com/tools/ryot) - Self-hosted tracker for media consumption and fitness, with imports from Trakt, Goodreads, MyAnimeList, Plex, Jellyfin and more.
 - [Scrob](https://openaltfinder.com/tools/scrob) - Self-hosted media tracker that syncs your Jellyfin, Plex, or Emby libraries, tracks watch history, ratings, and lists — your own private Letterboxd + Trakt.
 - [Watcharr](https://openaltfinder.com/tools/watcharr) - Self-hostable watchlist tracker for movies, TV shows, anime, and video games with a clean modern UI.
